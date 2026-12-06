@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+	<file target-language="de" source-language="en" datatype="plaintext" original="EXT:cy_task_management/Configuration/Sets/CyTaskManagement/labels.xlf" product-name="cy_task_management">
+		<header/>
+		<body>
+			<trans-unit id="label">
+				<source>Task management</source>
+				<target state="translated">Aufgabenverwaltung</target>
+			</trans-unit>
+			<trans-unit id="categories.cyTaskManagement">
+				<source>Task management</source>
+				<target state="translated">Aufgabenverwaltung</target>
+			</trans-unit>
+			<trans-unit id="settings.cyTaskManagement.view.templateRootPath">
+				<source>Path to the templates (frontend)</source>
+				<target state="translated">Pfad zu den Templates (Frontend)</target>
+			</trans-unit>
+			<trans-unit id="settings.description.cyTaskManagement.view.templateRootPath">
+				<source>Folder with own templates. Templates missing there are taken from the extension. Example: EXT:my_sitepackage/Resources/Private/Extensions/CyTaskManagement/Templates/</source>
+				<target state="translated">Ordner mit eigenen Templates. Was dort fehlt, kommt aus der Extension. Beispiel: EXT:my_sitepackage/Resources/Private/Extensions/CyTaskManagement/Templates/</target>
+			</trans-unit>
+			<trans-unit id="settings.cyTaskManagement.view.partialRootPath">
+				<source>Path to the partials (frontend)</source>
+				<target state="translated">Pfad zu den Partials (Frontend)</target>
+			</trans-unit>
+			<trans-unit id="settings.description.cyTaskManagement.view.partialRootPath">
+				<source>Folder with own partials. Example: EXT:my_sitepackage/Resources/Private/Extensions/CyTaskManagement/Partials/</source>
+				<target state="translated">Ordner mit eigenen Partials. Beispiel: EXT:my_sitepackage/Resources/Private/Extensions/CyTaskManagement/Partials/</target>
+			</trans-unit>
+			<trans-unit id="settings.cyTaskManagement.view.layoutRootPath">
+				<source>Path to the layouts (frontend)</source>
+				<target state="translated">Pfad zu den Layouts (Frontend)</target>
+			</trans-unit>
+			<trans-unit id="settings.description.cyTaskManagement.view.layoutRootPath">
+				<source>Folder with own layouts. Example: EXT:my_sitepackage/Resources/Private/Extensions/CyTaskManagement/Layouts/</source>
+				<target state="translated">Ordner mit eigenen Layouts. Beispiel: EXT:my_sitepackage/Resources/Private/Extensions/CyTaskManagement/Layouts/</target>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>

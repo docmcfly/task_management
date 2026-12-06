@@ -1,29 +1,49 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
-<xliff version="1.0">
-	<file source-language="en" datatype="plaintext" original="EXT:taskmanagement/Resources/Private/Language/locallang.xlf" date="2021-11-21T08:36:35Z"
-		product-name="taskmanagement">
-		<header />
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+	<file source-language="en" datatype="plaintext" original="EXT:cy_task_management/Resources/Private/Language/locallang.xlf" product-name="cy_task_management">
+		<header/>
 		<body>
-			<trans-unit id="tx_taskmanagement_domain_model_task">
-				<source>Task</source>
-			</trans-unit>
-			<trans-unit id="tx_taskmanagement_domain_model_task.title">
-				<source>Title</source>
-			</trans-unit>
-			<trans-unit id="tx_taskmanagement_domain_model_task.done_at">
-				<source>Done At</source>
-			</trans-unit>
 			<trans-unit id="taskManagement.openTasks">
 				<source>Open tasks</source>
 			</trans-unit>
 			<trans-unit id="taskManagement.openTasks.createdBy">
-				<source>created by</source>
+				<source>Created by</source>
+			</trans-unit>
+			<trans-unit id="taskManagement.form.openTasks.repeatInformation">
+				<source>Re-issue the completed task after:</source>
+			</trans-unit>
+			<trans-unit id="taskManagement.form.openTasks.repeatPeriodUnit.singular.days">
+				<source>day</source>
+			</trans-unit>
+			<trans-unit id="taskManagement.form.openTasks.repeatPeriodUnit.singular.weeks">
+				<source>week</source>
+			</trans-unit>
+			<trans-unit id="taskManagement.form.openTasks.repeatPeriodUnit.singular.months">
+				<source>month</source>
+			</trans-unit>
+			<trans-unit id="taskManagement.form.openTasks.repeatPeriodUnit.singular.years">
+				<source>year</source>
+			</trans-unit>
+			<trans-unit id="taskManagement.form.openTasks.repeatPeriodUnit.plural.days">
+				<source>days</source>
+			</trans-unit>
+			<trans-unit id="taskManagement.form.openTasks.repeatPeriodUnit.plural.weeks">
+				<source>weeks</source>
+			</trans-unit>
+			<trans-unit id="taskManagement.form.openTasks.repeatPeriodUnit.plural.months">
+				<source>months</source>
+			</trans-unit>
+			<trans-unit id="taskManagement.form.openTasks.repeatPeriodUnit.plural.years">
+				<source>years</source>
 			</trans-unit>
 			<trans-unit id="taskManagement.doneTasks">
-				<source>Done tasks (last six months)</source>
+				<source>Done tasks (last 14 months)</source>
 			</trans-unit>
 			<trans-unit id="taskManagement.doneTasks.closedBy">
-				<source>closed by</source>
+				<source>Closed by</source>
+			</trans-unit>
+			<trans-unit id="taskManagement.form.doneTasks.reIssueAt">
+				<source>Re-issue the completed task:</source>
 			</trans-unit>
 			<trans-unit id="taskmanagement.form.confirmDoneTask">
 				<source>Are you sure that the task has been completed?</source>
@@ -35,13 +55,13 @@
 				<source>✓</source>
 			</trans-unit>
 			<trans-unit id="taskmanagement.form.doneTask.title">
-				<source>The task is done</source>
+				<source>Mark the task as done</source>
 			</trans-unit>
 			<trans-unit id="taskmanagement.form.removeTask">
 				<source>∅</source>
 			</trans-unit>
 			<trans-unit id="taskmanagement.form.removeTask.title">
-				<source>Remove this task</source>
+				<source>Delete the task</source>
 			</trans-unit>
 			<trans-unit id="taskManagement.form.createTask">
 				<source>+</source>
@@ -67,11 +87,11 @@
 			<trans-unit id="taskManagement.form.createTask.repeatPeriodUnit.optionYears">
 				<source>Years</source>
 			</trans-unit>
-			<trans-unit id="taskmanagement.form.duplcateTask">
+			<trans-unit id="taskmanagement.form.duplicateTask">
 				<source>♻</source>
 			</trans-unit>
-			<trans-unit id="taskmanagement.form.duplcateTask.title">
-				<source>Use this task as draft for a new task</source>
+			<trans-unit id="taskmanagement.form.duplicateTask.title">
+				<source>Use this task as template for a new task</source>
 			</trans-unit>
 			<trans-unit id="taskManagement.doneTasks.month.01">
 				<source>January</source>
@@ -109,97 +129,82 @@
 			<trans-unit id="taskManagement.doneTasks.month.12">
 				<source>December</source>
 			</trans-unit>
-
-			<trans-unit id="task.taskManagementInformer.title">
-				<source>Task management change informer</source>
-			</trans-unit>
-
-			<trans-unit id="task.taskManagementInformer.description">
-				<source>Informs the users if a task is repeated.</source>
-			</trans-unit>
-
-			<trans-unit id="task.taskManagementInformer.taskManagementStorageUid">
-				<source>Task storage uid</source>
-			</trans-unit>
-			<trans-unit id="task.taskManagementInformer.error.invalidPage.taskManagementStorageUid">
-				<source>The specified task storage uid is not a valid page.</source>
-			</trans-unit> 
-			
-			<trans-unit id="task.taskManagementInformer.informFeUserGroupUids">
-				<source>User groups to be informed</source>
-			</trans-unit>
-
-			<trans-unit id="task.taskManagementInformer.error.invalidFrontendUserGroup.informFeUserGroupUids">
-				<source>The list contains the following invalid user group: %1 </source>
-			</trans-unit>
-			
-			<trans-unit id="task.taskManagementInformer.infoMailTargetPageUid">
-				<source>Target page (uid) of the link to the taskmanagement</source>
-			</trans-unit>
-			<trans-unit id="task.taskManagementInformer.error.invalidPage.infoMailTargetPageUid">
-				<source>The specified target page uid is not a valid page.</source>
-			</trans-unit> 
-
-			<trans-unit id="task.taskManagementInformer.siteIdentifier">
-				<source>Site identifier</source>
-				<target state="tanslated">Site Identifier (Eindeutige Kennung)</target>
-			</trans-unit>
-			<trans-unit id="task.taskManagementInformer.error.siteNotFound.siteIdentifier">
-				<source>Site with specified identifier not found.</source>
-				<target state="tanslated">Site mit dem angebebenen identifier wurde nicht gefunden.</target>
-			</trans-unit>
-
-			<trans-unit id="task.taskManagementInformer.subject">
-				<source>Subject-Text of the informer mail</source>
-			</trans-unit>
-			<trans-unit id="task.taskManagementInformer.subject.default">
-				<source>A repetitive task has been put on again</source>
-			</trans-unit>
-
-			<trans-unit id="task.taskManagementInformer.error.required.subject">
-				<source>The subject text is required.</source>
-				<target state="tanslated">Der Betreff-Text ist verpflichtend.</target>
-			</trans-unit>
-			
-			<trans-unit id="task.taskManagementInformer.senderName">
-				<source>Sender name (If you leave this field blank, a default name will be used)</source>
-			</trans-unit>
-
-
-
 			<trans-unit id="taskManagement.settings.title">
-				<source>Setting of the task management</source>
+				<source>Task management settings</source>
 			</trans-unit>
 			<trans-unit id="taskManagement.settings.form.infoMailWhenRepeatedTaskAdded">
-				<source>Sends a notification email when repetitive tasks have been hung up again.</source>
+				<source>Send me an info mail when a repeated task is put on the board again.</source>
 			</trans-unit>
 			<trans-unit id="taskManagement.settings.form.submit">
 				<source>Save</source>
 			</trans-unit>
-
-			<trans-unit id="taskManagementsettings.error.notLoggedIn">
+			<trans-unit id="taskManagement.settings.error.notLoggedIn">
 				<source>You are not logged in.</source>
 			</trans-unit>
-
+			<trans-unit id="task.taskManagementInformer.group">
+				<source>Task management</source>
+			</trans-unit>
+			<trans-unit id="task.taskManagementInformer.title">
+				<source>Informer service</source>
+			</trans-unit>
+			<trans-unit id="task.taskManagementInformer.description">
+				<source>Puts repeated tasks back on the task board and informs the selected frontend user groups by mail.</source>
+			</trans-unit>
+			<trans-unit id="task.taskManagementInformer.taskManagementStorageUid">
+				<source>Task storage page</source>
+			</trans-unit>
+			<trans-unit id="task.taskManagementInformer.informFeUserGroupUids">
+				<source>Frontend user groups to be informed</source>
+			</trans-unit>
+			<trans-unit id="task.taskManagementInformer.infoMailTargetPageUid">
+				<source>Target page (page with the task board)</source>
+			</trans-unit>
+			<trans-unit id="task.taskManagementInformer.senderName">
+				<source>Sender name (empty: "Informer service")</source>
+			</trans-unit>
+			<trans-unit id="task.taskManagementInformer.subject">
+				<source>Subject of the info mail</source>
+			</trans-unit>
+			<trans-unit id="task.taskManagementInformer.subject.default">
+				<source>A repeated task is on the board again</source>
+			</trans-unit>
+			<trans-unit id="task.taskManagementInformer.error.invalidPage.taskManagementStorageUid">
+				<source>The task storage page is not a valid page.</source>
+			</trans-unit>
+			<trans-unit id="task.taskManagementInformer.error.required.informFeUserGroupUids">
+				<source>Select at least one frontend user group.</source>
+			</trans-unit>
+			<trans-unit id="task.taskManagementInformer.error.invalidFrontendUserGroup.informFeUserGroupUids">
+				<source>The list contains an invalid frontend user group: %1</source>
+			</trans-unit>
+			<trans-unit id="task.taskManagementInformer.error.invalidPage.infoMailTargetPageUid">
+				<source>The target page is not a valid page.</source>
+			</trans-unit>
+			<trans-unit id="task.taskManagementInformer.error.siteNotFound.infoMailTargetPageUid">
+				<source>The target page does not belong to a site.</source>
+			</trans-unit>
+			<trans-unit id="task.taskManagementInformer.error.required.subject">
+				<source>Enter a subject.</source>
+			</trans-unit>
 			<trans-unit id="task.taskManagementInformer.informMail.senderName">
 				<source>Informer service</source>
 			</trans-unit>
-
 			<trans-unit id="task.taskManagementInformer.informMail.salutation">
 				<source>Hello %s</source>
 			</trans-unit>
 			<trans-unit id="task.taskManagementInformer.informMail.teaser">
-				<source>At least one repetitive task has been reissued. You can find the task under: </source>
+				<source>At least one repeated task is on the board again. You can find the tasks here:</source>
 			</trans-unit>
 			<trans-unit id="task.taskManagementInformer.informMail.targetLink">
 				<source>Link to the task management...</source>
 			</trans-unit>
 			<trans-unit id="task.taskManagementInformer.informMail.footer">
-				<source>Best regards, 
+				<source>You receive this mail because you switched on the info mail in the task management.</source>
+			</trans-unit>
+			<trans-unit id="task.taskManagementInformer.informMail.regards">
+				<source>Best regards,
 your webmaster</source>
 			</trans-unit>
-
-
 		</body>
 	</file>
 </xliff>

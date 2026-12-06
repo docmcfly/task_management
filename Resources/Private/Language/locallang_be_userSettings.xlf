@@ -1,13 +1,13 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
-<xliff version="1.0">
-	<file source-language="en" datatype="plaintext" original="messages" date="2020-03-18T15:36:48Z" product-name="participants">
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+	<file source-language="en" datatype="plaintext" original="EXT:cy_task_management/Resources/Private/Language/locallang_be_userSettings.xlf" product-name="cy_task_management">
 		<header/>
 		<body>
 			<trans-unit id="plugin.name">
-				<source>Plugin for the task management settings</source>
+				<source>Task management: personal settings</source>
 			</trans-unit>
 			<trans-unit id="plugin.description">
-				<source>With this plugin the user can set the proteries of the task management.</source>
+				<source>Logged in users switch the info mail for repeated tasks on or off.</source>
 			</trans-unit>
 		</body>
 	</file>

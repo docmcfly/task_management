@@ -1,15 +1,12 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
-<xliff version="1.0">
-	<file source-language="en" datatype="plaintext" original="messages" product-name="cylancer cySendMails">
-		<header />
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+	<file target-language="de" source-language="en" datatype="plaintext" original="EXT:cy_task_management/Resources/Private/Language/locallang_be.xlf" product-name="cy_task_management">
+		<header/>
 		<body>
-
-			<!-- Plugin group -->
 			<trans-unit id="plugins.group.cyTaskManagement.name">
 				<source>Simple task management</source>
-				<target state="tanslated">Einfache Aufgabenverwaltung</target>
+				<target state="translated">Einfache Aufgabenverwaltung</target>
 			</trans-unit>
-
 		</body>
 	</file>
 </xliff>

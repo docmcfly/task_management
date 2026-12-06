@@ -1,31 +1,31 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
-<xliff version="1.0">
-	<file source-language="en" datatype="plaintext"  date="2021-11-21T08:36:35Z" product-name="taskmanagement">
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+	<file target-language="de" source-language="en" datatype="plaintext" original="EXT:cy_task_management/Resources/Private/Language/locallang_be_taskboard.xlf" product-name="cy_task_management">
 		<header/>
 		<body>
 			<trans-unit id="plugin.name">
 				<source>Task management board</source>
-				<target state="tanslated">Aufgabenverwaltung</target>
+				<target state="translated">Aufgabenverwaltung</target>
 			</trans-unit>
 			<trans-unit id="plugin.description">
-				<source>Lists all tasks and you kann create and edit open tasks.</source>
-				<target state="tanslated">Listet alle offenen und abgeschlossenen Aufgaben auf. Es können neue erstellt, unerledigte gelöscht und offene Aufgaben abgeschlossen werden.</target>
+				<source>Lists open and done tasks. Logged in users create, complete, duplicate and delete tasks.</source>
+				<target state="translated">Listet offene und erledigte Aufgaben. Angemeldete Personen können Aufgaben anlegen, erledigen, als Vorlage verwenden und löschen.</target>
 			</trans-unit>
 			<trans-unit id="flexforms_general.title">
 				<source>Common settings</source>
-				<target state="tanslated">Allgemeine Einstellungen</target>
+				<target state="translated">Allgemeine Einstellungen</target>
 			</trans-unit>
 			<trans-unit id="flexforms_general.settings.renderType">
 				<source>Representation form</source>
-				<target state="tanslated">Darstellungsform</target>
+				<target state="translated">Darstellungsform</target>
 			</trans-unit>
-			<trans-unit id="flexforms_general.settings.renderType.simnple">
+			<trans-unit id="flexforms_general.settings.renderType.simple">
 				<source>Simple</source>
-				<target state="tanslated">Einfach</target>
+				<target state="translated">Einfach</target>
 			</trans-unit>
 			<trans-unit id="flexforms_general.settings.renderType.full">
 				<source>All options</source>
-				<target state="tanslated">Alle Möglichkeiten (erweitert)</target>
+				<target state="translated">Alle Möglichkeiten (erweitert)</target>
 			</trans-unit>
 		</body>
 	</file>

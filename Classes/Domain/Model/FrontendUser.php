@@ -11,13 +11,11 @@ use TYPO3\CMS\Extbase\Persistence\ObjectStorage;
  * For the full copyright and license information, please read the
  * LICENSE.txt file that was distributed with this source code.
  *
- * (c) 2025 C.Gogolin <service@cylancer.net>
+ * (c) 2025-2026 C. Gogolin <service@cylancer.net>
  *
  */
 class FrontendUser extends AbstractEntity
 {
-
-    protected bool $currentlyOffDuty = false;
 
     /** @var ObjectStorage<FrontendUserGroup> */
     protected ObjectStorage $usergroup;
@@ -124,20 +122,5 @@ class FrontendUser extends AbstractEntity
     public function setInfoMailWhenRepeatedTaskAdded(bool $b): void
     {
         $this->infoMailWhenRepeatedTaskAdded = $b;
-    }
-
-
-    private function getSubUserGroups(FrontendUserGroup $frontendUserGroup, array &$duplicateProtection): array
-    {
-        $return = [];
-        /** @var FrontendUserGroup $sg */
-        foreach ($frontendUserGroup->getSubgroup() as $sg) {
-            if (!in_array($sg->getUid(), $duplicateProtection)) {
-                $duplicateProtection[] = $sg->getUid();
-                $return[$sg->getTitle()] = $sg;
-                $return = array_merge($return, $this->getSubUserGroups($sg, $duplicateProtection));
-            }
-        }
-        return $return;
     }
 }

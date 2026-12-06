@@ -1,26 +1,33 @@
 <?php
+
+/**
+ *
+ * This file is part of the "Task management" Extension for TYPO3 CMS.
+ *
+ * For the full copyright and license information, please read the
+ * LICENSE.txt file that was distributed with this source code.
+ *
+ * (c) 2025-2026 C. Gogolin <service@cylancer.net>
+ *
+ */
 return [
     'ctrl' => [
         'title' => 'LLL:EXT:cy_task_management/Resources/Private/Language/locallang_db.xlf:tx_cytaskmanagement_domain_model_task',
         'label' => 'title',
         'tstamp' => 'tstamp',
         'crdate' => 'crdate',
-        'versioningWS' => true,
-        'languageField' => 'sys_language_uid',
-        'transOrigPointerField' => 'l10n_parent',
-        'transOrigDiffSourceField' => 'l10n_diffsource',
+        'default_sortby' => 'crdate DESC',
         'delete' => 'deleted',
         'enablecolumns' => [
             'disabled' => 'hidden',
             'starttime' => 'starttime',
             'endtime' => 'endtime'
         ],
-        'searchFields' => 'title',
         'iconfile' => 'EXT:cy_task_management/Resources/Public/Icons/tx_taskmanagement_domain_model_task.gif'
     ],
     'types' => [
         '1' => [
-            'showitem' => 'title, done_at, user, repeat_period_count, repeat_period_unit, next_repetition '
+            'showitem' => 'title, done_at, user, repeat_period_count, repeat_period_unit, next_repetition'
         ]
     ],
     'columns' => [
@@ -41,8 +48,7 @@ return [
             'config' => [
                 'type' => 'datetime',
                 'format' => 'datetime',
-                'eval' => 'datetime',
-                'default' => time(),
+                'searchable' => false,
                 'readOnly' => true,
             ]
         ],
@@ -54,6 +60,7 @@ return [
                 'foreign_table' => 'fe_users',
                 'minitems' => 1,
                 'maxitems' => 1,
+                'searchable' => false,
                 'readOnly' => true,
             ]
         ],
@@ -65,6 +72,7 @@ return [
                 'size' => 6,
                 'eval' => 'trim',
                 'default' => 'weeks',
+                'searchable' => false,
                 'readOnly' => true,
             ]
         ],
@@ -74,7 +82,8 @@ return [
             'config' => [
                 'type' => 'number',
                 'size' => 6,
-                'default' => '1',
+                'default' => 1,
+                'searchable' => false,
                 'readOnly' => true,
             ]
         ],
@@ -84,12 +93,10 @@ return [
             'config' => [
                 'type' => 'datetime',
                 'format' => 'date',
-                'eval' => 'date',
                 'dbType' => 'date',
-                'default' => time(),
+                'searchable' => false,
                 'readOnly' => true,
             ]
         ],
-        
     ]
 ];

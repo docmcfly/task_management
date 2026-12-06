@@ -6,3 +6,5 @@ services:
 
   Cylancer\CyTaskManagement\:
     resource: '../Classes/*'
+    exclude:
+      - '../Classes/Domain/Model/*'

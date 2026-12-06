@@ -1,6 +1,17 @@
 <?php
 defined('TYPO3') || die();
 
+/**
+ *
+ * This file is part of the "Task management" Extension for TYPO3 CMS.
+ *
+ * For the full copyright and license information, please read the
+ * LICENSE.txt file that was distributed with this source code.
+ *
+ * (c) 2025-2026 C. Gogolin <service@cylancer.net>
+ *
+ */
+
 use \TYPO3\CMS\Core\Utility\ExtensionManagementUtility;
 
 $translatePrefix = 'LLL:EXT:cy_task_management/Resources/Private/Language/locallang_db.xlf:tx_cytaskmanagement_domain_model_user';
@@ -20,7 +31,6 @@ ExtensionManagementUtility::addTCAcolumns(
                         'label' => '',
                     ]
                 ],
-                'readOnly' => true,
             ]
         ],
 

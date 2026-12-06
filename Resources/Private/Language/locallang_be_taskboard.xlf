@@ -1,13 +1,13 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
-<xliff version="1.0">
-	<file source-language="en" datatype="plaintext"  date="2021-11-21T08:36:35Z" product-name="taskmanagement">
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+	<file source-language="en" datatype="plaintext" original="EXT:cy_task_management/Resources/Private/Language/locallang_be_taskboard.xlf" product-name="cy_task_management">
 		<header/>
 		<body>
 			<trans-unit id="plugin.name">
 				<source>Task management board</source>
 			</trans-unit>
 			<trans-unit id="plugin.description">
-				<source>Lists all tasks and you kann create and edit open tasks.</source>
+				<source>Lists open and done tasks. Logged in users create, complete, duplicate and delete tasks.</source>
 			</trans-unit>
 			<trans-unit id="flexforms_general.title">
 				<source>Common settings</source>
@@ -15,13 +15,12 @@
 			<trans-unit id="flexforms_general.settings.renderType">
 				<source>Representation form</source>
 			</trans-unit>
-			<trans-unit id="flexforms_general.settings.renderType.simnple">
+			<trans-unit id="flexforms_general.settings.renderType.simple">
 				<source>Simple</source>
 			</trans-unit>
 			<trans-unit id="flexforms_general.settings.renderType.full">
 				<source>All options</source>
 			</trans-unit>
-			
 		</body>
 	</file>
 </xliff>

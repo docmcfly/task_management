@@ -1,27 +1,43 @@
 {
-	"name" : "cylanver/cy_task_management",
-	"type" : "typo3-cms-extension",
-	"license" : "GPL-2.0-or-later",
-	"description" : "A small tast management extension for TYPO3",
-	"authors" : [{
-		"name" : "C. Gogolin",
-		"role" : "Developer"
-	}, {
-		"name" : "C. Gogolin",
-		"role" : "Product Manager"
-	}
-	],
-	"require" : {
-		"typo3/cms-core" : "^13.4"
-	},
-	"autoload" : {
-		"psr-4" : {
-			"Cylancer\\CyTaskManagement\\" : "Classes/"
-		}
-	},
-	"extra" : {
-		"typo3/cms" : {
-			"extension-key" : "cytaskmanagement"
-		}
-	}
+  "name": "cylancer/cy_task_management",
+  "type": "typo3-cms-extension",
+  "license": "GPL-2.0-or-later",
+  "description": "Task management - A simple task management: create, delete and complete tasks, display open and closed tasks, repeat tasks automatically.",
+  "keywords": [
+    "TYPO3",
+    "extension",
+    "task management",
+    "tasks",
+    "scheduler"
+  ],
+  "authors": [
+    {
+      "name": "C. Gogolin",
+      "email": "service@cylancer.net",
+      "role": "Developer"
+    }
+  ],
+  "require": {
+    "php": "^8.2",
+    "typo3/cms-core": "^14.3",
+    "typo3/cms-extbase": "^14.3",
+    "typo3/cms-fluid": "^14.3",
+    "typo3/cms-frontend": "^14.3",
+    "typo3/cms-scheduler": "^14.3",
+    "bk2k/bootstrap-package": "^16.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "Cylancer\\CyTaskManagement\\": "Classes/"
+    }
+  },
+  "extra": {
+    "typo3/cms": {
+      "extension-key": "cy_task_management",
+      "version": "5.3.4",
+      "Package": {
+        "providesPackages": {}
+      }
+    }
+  }
 }

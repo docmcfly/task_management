@@ -1,20 +1,14 @@
 <html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" data-namespace-typo3-fluid="true">
-<head>
-	<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
-</head>
-<body>
-<f:layout name="TaskManagementInfoMail"/>
+<f:layout name="TaskManagementInfoMail" />
 <f:section name="content">
-<f:translate key="LLL:EXT:cy_task_management/Resources/Private/Language/locallang.xlf:task.taskManagementInformer.informMail.salutation" arguments="{0:user.name}" />
+<f:translate key="LLL:EXT:cy_task_management/Resources/Private/Language/locallang.xlf:task.taskManagementInformer.informMail.salutation" arguments="{0: user.name}" />
 
 <f:translate key="LLL:EXT:cy_task_management/Resources/Private/Language/locallang.xlf:task.taskManagementInformer.informMail.teaser" />
 
-<f:uri.action linkAccessRestrictedPages="true" extensionName="CyTaskManagement" pluginName="Taskboard" absolute="true" pageUid="{pageUid}" noCache="true" action="show" controller="Taskboard"/>
+<f:uri.action linkAccessRestrictedPages="true" absolute="true" pageUid="{pageUid}" noCache="true" extensionName="CyTaskManagement" pluginName="Taskboard" controller="Taskboard" action="show" />
 
 <f:translate key="LLL:EXT:cy_task_management/Resources/Private/Language/locallang.xlf:task.taskManagementInformer.informMail.footer" />
- 
+
 <f:translate key="LLL:EXT:cy_task_management/Resources/Private/Language/locallang.xlf:task.taskManagementInformer.informMail.regards" />
 </f:section>
-</body></html>
-
-
+</html>

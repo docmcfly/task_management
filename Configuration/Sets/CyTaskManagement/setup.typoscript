@@ -1,0 +1,29 @@
+# This file is part of the "Task management" Extension for TYPO3 CMS.
+#
+# For the full copyright and license information, please read the
+# LICENSE.txt file that was distributed with this source code.
+#
+# (c) 2025-2026 C. Gogolin <service@cylancer.net>
+
+# TypoScript of the set "cylancer/cy-task-management". The paths of your own templates are set in the site settings
+# (Site Management > Sites > Settings, category "Task management") or with
+# plugin.tx_cytaskmanagement.view.templateRootPaths.20 = ... in your own TypoScript.
+# Index 0 is always the extension itself: files missing in your own folder are taken from there.
+plugin.tx_cytaskmanagement {
+	view {
+		templateRootPaths {
+			0 = EXT:cy_task_management/Resources/Private/Templates/
+			10 = {$cyTaskManagement.view.templateRootPath}
+		}
+
+		partialRootPaths {
+			0 = EXT:cy_task_management/Resources/Private/Partials/
+			10 = {$cyTaskManagement.view.partialRootPath}
+		}
+
+		layoutRootPaths {
+			0 = EXT:cy_task_management/Resources/Private/Layouts/
+			10 = {$cyTaskManagement.view.layoutRootPath}
+		}
+	}
+}

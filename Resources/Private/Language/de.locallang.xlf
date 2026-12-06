@@ -1,302 +1,278 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
-<xliff version="1.0">
-	<file source-language="en" datatype="plaintext" original="EXT:taskmanagement/Resources/Private/Language/locallang.xlf" date="2021-11-21T08:36:35Z"
-		product-name="taskmanagement">
-		<header />
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+	<file target-language="de" source-language="en" datatype="plaintext" original="EXT:cy_task_management/Resources/Private/Language/locallang.xlf" product-name="cy_task_management">
+		<header/>
 		<body>
-			<trans-unit id="tx_taskmanagement_domain_model_task">
-				<source>Task</source>
-				<target state="tanslated">Aufgabe</target>
-			</trans-unit>
-			<trans-unit id="tx_taskmanagement_domain_model_task.title">
-				<source>Task title</source>
-				<target state="tanslated">Aufgabenbeschreibung</target>
-			</trans-unit>
-			<trans-unit id="tx_taskmanagement_domain_model_task.done_at">
-				<source>Done At</source>
-				<target state="tanslated">Erledigt am</target>
-			</trans-unit>
 			<trans-unit id="taskManagement.openTasks">
 				<source>Open tasks</source>
-				<target state="tanslated">Offene Aufgaben</target>
+				<target state="translated">Offene Aufgaben</target>
 			</trans-unit>
 			<trans-unit id="taskManagement.openTasks.createdBy">
-				<source>created by</source>
-				<target state="tanslated">angelegt von</target>
+				<source>Created by</source>
+				<target state="translated">Angelegt von</target>
 			</trans-unit>
-
 			<trans-unit id="taskManagement.form.openTasks.repeatInformation">
 				<source>Re-issue the completed task after:</source>
-				<target state="tanslated">Wiederauflage der erledigten Aufgabe nach:</target>
+				<target state="translated">Wiederauflage der erledigten Aufgabe nach:</target>
 			</trans-unit>
 			<trans-unit id="taskManagement.form.openTasks.repeatPeriodUnit.singular.days">
 				<source>day</source>
-				<target state="tanslated">Tag</target>
+				<target state="translated">Tag</target>
 			</trans-unit>
 			<trans-unit id="taskManagement.form.openTasks.repeatPeriodUnit.singular.weeks">
 				<source>week</source>
-				<target state="tanslated">Woche</target>
+				<target state="translated">Woche</target>
 			</trans-unit>
 			<trans-unit id="taskManagement.form.openTasks.repeatPeriodUnit.singular.months">
 				<source>month</source>
-				<target state="tanslated">Monat</target>
+				<target state="translated">Monat</target>
 			</trans-unit>
 			<trans-unit id="taskManagement.form.openTasks.repeatPeriodUnit.singular.years">
 				<source>year</source>
-				<target state="tanslated">Jahr</target>
+				<target state="translated">Jahr</target>
 			</trans-unit>
 			<trans-unit id="taskManagement.form.openTasks.repeatPeriodUnit.plural.days">
 				<source>days</source>
-				<target state="tanslated">Tage</target>
+				<target state="translated">Tage</target>
 			</trans-unit>
 			<trans-unit id="taskManagement.form.openTasks.repeatPeriodUnit.plural.weeks">
 				<source>weeks</source>
-				<target state="tanslated">Wochen</target>
+				<target state="translated">Wochen</target>
 			</trans-unit>
 			<trans-unit id="taskManagement.form.openTasks.repeatPeriodUnit.plural.months">
 				<source>months</source>
-				<target state="tanslated">Monate</target>
+				<target state="translated">Monate</target>
 			</trans-unit>
 			<trans-unit id="taskManagement.form.openTasks.repeatPeriodUnit.plural.years">
 				<source>years</source>
-				<target state="tanslated">Jahre</target>
+				<target state="translated">Jahre</target>
 			</trans-unit>
-
 			<trans-unit id="taskManagement.doneTasks">
-				<source>Done tasks (last six months)</source>
-				<target state="tanslated">Abgeschlossene Aufgaben (die letzten 14 Monate)</target>
+				<source>Done tasks (last 14 months)</source>
+				<target state="translated">Abgeschlossene Aufgaben (die letzten 14 Monate)</target>
 			</trans-unit>
 			<trans-unit id="taskManagement.doneTasks.closedBy">
 				<source>Closed by</source>
-				<target state="tanslated">Erledigt von</target>
+				<target state="translated">Erledigt von</target>
 			</trans-unit>
 			<trans-unit id="taskManagement.form.doneTasks.reIssueAt">
 				<source>Re-issue the completed task:</source>
-				<target state="tanslated">Wiederauflage der erledigten Aufgabe:</target>
+				<target state="translated">Wiederauflage der erledigten Aufgabe:</target>
 			</trans-unit>
-			
 			<trans-unit id="taskmanagement.form.confirmDoneTask">
 				<source>Are you sure that the task has been completed?</source>
-				<target state="tanslated">Bist Du sicher, dass die Aufgabe vollständig erledigt wurde?</target>
+				<target state="translated">Bist Du sicher, dass die Aufgabe vollständig erledigt wurde?</target>
 			</trans-unit>
 			<trans-unit id="taskmanagement.form.confirmRemoveTask">
 				<source>Do you really want to delete the task?</source>
-				<target state="tanslated">Willst Du die Aufgabe wirklich löschen?</target>
+				<target state="translated">Willst Du die Aufgabe wirklich löschen?</target>
 			</trans-unit>
 			<trans-unit id="taskmanagement.form.doneTask">
 				<source>✓</source>
-				<target state="tanslated">✓</target>
+				<target state="translated">✓</target>
 			</trans-unit>
 			<trans-unit id="taskmanagement.form.doneTask.title">
-				<source>The task is done</source>
-				<target state="tanslated">Die Aufgabe ist erledigt.</target>
+				<source>Mark the task as done</source>
+				<target state="translated">Aufgabe als erledigt markieren</target>
 			</trans-unit>
 			<trans-unit id="taskmanagement.form.removeTask">
 				<source>∅</source>
-				<target state="tanslated">∅</target>
+				<target state="translated">∅</target>
 			</trans-unit>
 			<trans-unit id="taskmanagement.form.removeTask.title">
-				<source>Remove this task</source>
-				<target state="tanslated">Löschen der Aufgabe</target>
+				<source>Delete the task</source>
+				<target state="translated">Aufgabe löschen</target>
 			</trans-unit>
 			<trans-unit id="taskManagement.form.createTask">
 				<source>+</source>
-				<target state="tanslated">+</target>
+				<target state="translated">+</target>
 			</trans-unit>
 			<trans-unit id="taskManagement.form.createTask.title">
 				<source>Create a new task</source>
-				<target state="tanslated">Neue Aufgabe anlegen</target>
+				<target state="translated">Neue Aufgabe anlegen</target>
 			</trans-unit>
 			<trans-unit id="taskManagement.form.createTask.enableRepetition">
-				<source>Re-issue the task after:</source>
-				<target state="tanslated">Wiederauflage der Aufgabe nach:</target>
+				<source>Repeat the task after:</source>
+				<target state="translated">Wiederauflage der Aufgabe nach:</target>
 			</trans-unit>
 			<trans-unit id="taskManagement.form.createTask.enableRepetition.description">
 				<source>After the task is completed, it will be put back on after the specified period of time.</source>
-				<target state="tanslated">Nach der Erledigung der Aufgabe wird die Aufgabe nach dem angegebenen Zeitraum wieder aufgelegt.</target>
+				<target state="translated">Nach der Erledigung der Aufgabe wird die Aufgabe nach dem angegebenen Zeitraum wieder aufgelegt.</target>
 			</trans-unit>
 			<trans-unit id="taskManagement.form.createTask.repeatPeriodUnit.optionDays">
 				<source>Days</source>
-				<target state="tanslated">Tage</target>
+				<target state="translated">Tage</target>
 			</trans-unit>
 			<trans-unit id="taskManagement.form.createTask.repeatPeriodUnit.optionWeeks">
 				<source>Weeks</source>
-				<target state="tanslated">Wochen</target>
+				<target state="translated">Wochen</target>
 			</trans-unit>
 			<trans-unit id="taskManagement.form.createTask.repeatPeriodUnit.optionMonths">
 				<source>Months</source>
-				<target state="tanslated">Monate</target>
+				<target state="translated">Monate</target>
 			</trans-unit>
 			<trans-unit id="taskManagement.form.createTask.repeatPeriodUnit.optionYears">
 				<source>Years</source>
-				<target state="tanslated">Jahre</target>
+				<target state="translated">Jahre</target>
 			</trans-unit>
-			<trans-unit id="taskmanagement.form.duplcateTask">
+			<trans-unit id="taskmanagement.form.duplicateTask">
 				<source>♻</source>
-				<target state="tanslated">♻</target>
+				<target state="translated">♻</target>
 			</trans-unit>
-			<trans-unit id="taskmanagement.form.duplcateTask.title">
-				<source>Use this task as draft for a new task</source>
-				<target state="tanslated">Verwende diese Aufgabe als Vorlage für eine neue Aufgabe</target>
+			<trans-unit id="taskmanagement.form.duplicateTask.title">
+				<source>Use this task as template for a new task</source>
+				<target state="translated">Verwende diese Aufgabe als Vorlage für eine neue Aufgabe</target>
 			</trans-unit>
 			<trans-unit id="taskManagement.doneTasks.month.01">
 				<source>January</source>
-				<target state="tanslated">Januar</target>
+				<target state="translated">Januar</target>
 			</trans-unit>
 			<trans-unit id="taskManagement.doneTasks.month.02">
 				<source>February</source>
-				<target state="tanslated">Februar</target>
+				<target state="translated">Februar</target>
 			</trans-unit>
 			<trans-unit id="taskManagement.doneTasks.month.03">
 				<source>March</source>
-				<target state="tanslated">März</target>
+				<target state="translated">März</target>
 			</trans-unit>
 			<trans-unit id="taskManagement.doneTasks.month.04">
 				<source>April</source>
-				<target state="tanslated">April</target>
+				<target state="translated">April</target>
 			</trans-unit>
 			<trans-unit id="taskManagement.doneTasks.month.05">
 				<source>May</source>
-				<target state="tanslated">Mai</target>
+				<target state="translated">Mai</target>
 			</trans-unit>
 			<trans-unit id="taskManagement.doneTasks.month.06">
 				<source>June</source>
-				<target state="tanslated">Juni</target>
+				<target state="translated">Juni</target>
 			</trans-unit>
 			<trans-unit id="taskManagement.doneTasks.month.07">
 				<source>July</source>
-				<target state="tanslated">Juli</target>
+				<target state="translated">Juli</target>
 			</trans-unit>
 			<trans-unit id="taskManagement.doneTasks.month.08">
 				<source>August</source>
-				<target state="tanslated">August</target>
+				<target state="translated">August</target>
 			</trans-unit>
 			<trans-unit id="taskManagement.doneTasks.month.09">
 				<source>September</source>
-				<target state="tanslated">September</target>
+				<target state="translated">September</target>
 			</trans-unit>
 			<trans-unit id="taskManagement.doneTasks.month.10">
 				<source>October</source>
-				<target state="tanslated">Oktober</target>
+				<target state="translated">Oktober</target>
 			</trans-unit>
 			<trans-unit id="taskManagement.doneTasks.month.11">
 				<source>November</source>
-				<target state="tanslated">November</target>
+				<target state="translated">November</target>
 			</trans-unit>
 			<trans-unit id="taskManagement.doneTasks.month.12">
 				<source>December</source>
-				<target state="tanslated">Dezember</target>
+				<target state="translated">Dezember</target>
 			</trans-unit>
-
-			<trans-unit id="task.taskManagementInformer.title">
-				<source>Task management change informer</source>
-				<target>Aufgabenverwalungsänderungsmelder</target>
-			</trans-unit>
-
-			<trans-unit id="task.taskManagementInformer.description">
-				<source>Informs the users if a task is repeated.</source>
-				<target>Informiert die Nutzer, wenn eine Aufgaben automatisch wiederholt wird.</target>
-			</trans-unit>
-
-			<trans-unit id="task.taskManagementInformer.taskManagementStorageUid">
-				<source>Task storage uid</source>
-				<target>Speicherort der Aufgaben</target>
-			</trans-unit>
-			<trans-unit id="task.taskManagementInformer.error.invalidPage.taskManagementStorageUid">
-				<source>The specified task storage uid is not a valid page.</source>
-				<target>Der angegebene Speicherort der Aufgaben ist keine gültige Seite. </target>
-			</trans-unit> 
-			
-			<trans-unit id="task.taskManagementInformer.informFeUserGroupUids">
-				<source>User groups to be informed</source>
-				<target>Zu informierende Benutzergruppen</target>
-			</trans-unit>
-			<trans-unit id="task.taskManagementInformer.error.invalidFrontendUserGroup.informFeUserGroupUids">
-				<source>The list contains the following invalid user group: %1 </source>
-				<target>Die Liste enthält die folgende ungültige Nutzergruppe: %1 </target>
-			</trans-unit>
-			
-			<trans-unit id="task.taskManagementInformer.infoMailTargetPageUid">
-				<source>Target page (uid) of the link to the taskmanagement</source>
-				<target>Zielseite (uid) des Links zum Taskmanagement</target>
-			</trans-unit>
-			<trans-unit id="task.taskManagementInformer.error.invalidPage.infoMailTargetPageUid">
-				<source>The specified target page uid is not a valid page.</source>
-				<target>Die angegebene Zielseite ist keine gültige Seite. </target>
-			</trans-unit> 
-
-			<trans-unit id="task.taskManagementInformer.siteIdentifier">
-				<source>Site identifier</source>
-				<target state="tanslated">Site Identifier (Eindeutige Kennung)</target>
-			</trans-unit>
-			<trans-unit id="task.taskManagementInformer.error.siteNotFound.siteIdentifier">
-				<source>Site with specified identifier not found.</source>
-				<target state="tanslated">Site mit dem angebebenen identifier wurde nicht gefunden.</target>
-			</trans-unit>
-
-			<trans-unit id="task.taskManagementInformer.subject">
-				<source>Subject-Text of the informer mail</source>
-				<target>Betreff-Text der Info-Mail</target>
-			</trans-unit>
-			<trans-unit id="task.taskManagementInformer.subject.default">
-				<source>A repetitive task has been put on again</source>
-				<target>Eine wiederholende Aufgaben wurde wieder aufgelegt</target>
-			</trans-unit>
-
-			<trans-unit id="task.taskManagementInformer.error.required.subject">
-				<source>The subject text is required.</source>
-				<target state="tanslated">Der Betreff-Text ist verpflichtend.</target>
-			</trans-unit>
-			
-			<trans-unit id="task.taskManagementInformer.senderName">
-				<source>Sender name (If you leave this field blank, a default name will be used)</source>
-				<target>Absendername (Wenn Sie dieses Feld leer lassen, wird ein Standardname verwendet)</target>
-			</trans-unit>
-
 			<trans-unit id="taskManagement.settings.title">
-				<source>Setting of the task management</source>
-				<target>Einstellung - Aufgabenverwaltung</target>
+				<source>Task management settings</source>
+				<target state="translated">Einstellungen zur Aufgabenverwaltung</target>
 			</trans-unit>
 			<trans-unit id="taskManagement.settings.form.infoMailWhenRepeatedTaskAdded">
-				<source>Sends a notification email when repetitive tasks have been hung up again.</source>
-				<target>Sendet eine Benachtigungs-E-Mail, wenn sich wiederholende Aufgaben wieder aufgelegt worden.</target>
+				<source>Send me an info mail when a repeated task is put on the board again.</source>
+				<target state="translated">Info-Mail an mich senden, wenn eine wiederkehrende Aufgabe wieder aufgelegt wurde.</target>
 			</trans-unit>
 			<trans-unit id="taskManagement.settings.form.submit">
 				<source>Save</source>
-				<target>Speichern</target>
+				<target state="translated">Speichern</target>
 			</trans-unit>
-
-			<trans-unit id="taskManagementsettings.error.notLoggedIn">
+			<trans-unit id="taskManagement.settings.error.notLoggedIn">
 				<source>You are not logged in.</source>
-				<target>Sie sind nicht eingeloggt.</target>
+				<target state="translated">Du bist nicht angemeldet.</target>
 			</trans-unit>
-
+			<trans-unit id="task.taskManagementInformer.group">
+				<source>Task management</source>
+				<target state="translated">Aufgabenverwaltung</target>
+			</trans-unit>
+			<trans-unit id="task.taskManagementInformer.title">
+				<source>Informer service</source>
+				<target state="translated">Informationsservice</target>
+			</trans-unit>
+			<trans-unit id="task.taskManagementInformer.description">
+				<source>Puts repeated tasks back on the task board and informs the selected frontend user groups by mail.</source>
+				<target state="translated">Legt wiederkehrende Aufgaben wieder auf und informiert die gewählten Benutzergruppen per Mail.</target>
+			</trans-unit>
+			<trans-unit id="task.taskManagementInformer.taskManagementStorageUid">
+				<source>Task storage page</source>
+				<target state="translated">Speicherort der Aufgaben</target>
+			</trans-unit>
+			<trans-unit id="task.taskManagementInformer.informFeUserGroupUids">
+				<source>Frontend user groups to be informed</source>
+				<target state="translated">Zu informierende Benutzergruppen</target>
+			</trans-unit>
+			<trans-unit id="task.taskManagementInformer.infoMailTargetPageUid">
+				<source>Target page (page with the task board)</source>
+				<target state="translated">Zielseite (Seite mit dem Aufgaben-Board)</target>
+			</trans-unit>
+			<trans-unit id="task.taskManagementInformer.senderName">
+				<source>Sender name (empty: "Informer service")</source>
+				<target state="translated">Absendername (leer: „Informationsservice“)</target>
+			</trans-unit>
+			<trans-unit id="task.taskManagementInformer.subject">
+				<source>Subject of the info mail</source>
+				<target state="translated">Betreff der Info-Mail</target>
+			</trans-unit>
+			<trans-unit id="task.taskManagementInformer.subject.default">
+				<source>A repeated task is on the board again</source>
+				<target state="translated">Eine wiederkehrende Aufgabe wurde wieder aufgelegt</target>
+			</trans-unit>
+			<trans-unit id="task.taskManagementInformer.error.invalidPage.taskManagementStorageUid">
+				<source>The task storage page is not a valid page.</source>
+				<target state="translated">Der Speicherort der Aufgaben ist keine gültige Seite.</target>
+			</trans-unit>
+			<trans-unit id="task.taskManagementInformer.error.required.informFeUserGroupUids">
+				<source>Select at least one frontend user group.</source>
+				<target state="translated">Bitte mindestens eine Benutzergruppe auswählen.</target>
+			</trans-unit>
+			<trans-unit id="task.taskManagementInformer.error.invalidFrontendUserGroup.informFeUserGroupUids">
+				<source>The list contains an invalid frontend user group: %1</source>
+				<target state="translated">Die Liste enthält eine ungültige Benutzergruppe: %1</target>
+			</trans-unit>
+			<trans-unit id="task.taskManagementInformer.error.invalidPage.infoMailTargetPageUid">
+				<source>The target page is not a valid page.</source>
+				<target state="translated">Die Zielseite ist keine gültige Seite.</target>
+			</trans-unit>
+			<trans-unit id="task.taskManagementInformer.error.siteNotFound.infoMailTargetPageUid">
+				<source>The target page does not belong to a site.</source>
+				<target state="translated">Die Zielseite gehört zu keiner Site.</target>
+			</trans-unit>
+			<trans-unit id="task.taskManagementInformer.error.required.subject">
+				<source>Enter a subject.</source>
+				<target state="translated">Bitte einen Betreff eingeben.</target>
+			</trans-unit>
 			<trans-unit id="task.taskManagementInformer.informMail.senderName">
 				<source>Informer service</source>
-				<target>Informationsservice</target>
+				<target state="translated">Informationsservice</target>
 			</trans-unit>
-
 			<trans-unit id="task.taskManagementInformer.informMail.salutation">
 				<source>Hello %s</source>
-				<target>Hallo %s</target>
+				<target state="translated">Hallo %s</target>
 			</trans-unit>
 			<trans-unit id="task.taskManagementInformer.informMail.teaser">
-				<source>At least one repetitive task has been reissued. You can find the task under: </source>
-				<target>Es wurde mindestens eine sich wiederholende Aufgaben wieder aufgelegt. Du findest die Aufgabe unter:</target>
+				<source>At least one repeated task is on the board again. You can find the tasks here:</source>
+				<target state="translated">Mindestens eine wiederkehrende Aufgabe wurde wieder aufgelegt. Du findest die Aufgaben hier:</target>
 			</trans-unit>
 			<trans-unit id="task.taskManagementInformer.informMail.targetLink">
 				<source>Link to the task management...</source>
-				<target>Link zur Aufgabenverwaltung...</target>
+				<target state="translated">Link zur Aufgabenverwaltung...</target>
 			</trans-unit>
 			<trans-unit id="task.taskManagementInformer.informMail.footer">
-				<source>Best regards, 
-your webmaster</source>
-				<target>Schöne Grüße
-Dein Webmaster</target>
+				<source>You receive this mail because you switched on the info mail in the task management.</source>
+				<target state="translated">Du erhältst diese Mail, weil du die Info-Mail in der Aufgabenverwaltung eingeschaltet hast.</target>
 			</trans-unit>
-
-
-
+			<trans-unit id="task.taskManagementInformer.informMail.regards">
+				<source>Best regards,
+your webmaster</source>
+				<target state="translated">Schöne Grüße
+dein Webmaster</target>
+			</trans-unit>
 		</body>
 	</file>
 </xliff>

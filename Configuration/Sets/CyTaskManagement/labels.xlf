@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+	<file source-language="en" datatype="plaintext" original="EXT:cy_task_management/Configuration/Sets/CyTaskManagement/labels.xlf" product-name="cy_task_management">
+		<header/>
+		<body>
+			<trans-unit id="label">
+				<source>Task management</source>
+			</trans-unit>
+			<trans-unit id="categories.cyTaskManagement">
+				<source>Task management</source>
+			</trans-unit>
+			<trans-unit id="settings.cyTaskManagement.view.templateRootPath">
+				<source>Path to the templates (frontend)</source>
+			</trans-unit>
+			<trans-unit id="settings.description.cyTaskManagement.view.templateRootPath">
+				<source>Folder with own templates. Templates missing there are taken from the extension. Example: EXT:my_sitepackage/Resources/Private/Extensions/CyTaskManagement/Templates/</source>
+			</trans-unit>
+			<trans-unit id="settings.cyTaskManagement.view.partialRootPath">
+				<source>Path to the partials (frontend)</source>
+			</trans-unit>
+			<trans-unit id="settings.description.cyTaskManagement.view.partialRootPath">
+				<source>Folder with own partials. Example: EXT:my_sitepackage/Resources/Private/Extensions/CyTaskManagement/Partials/</source>
+			</trans-unit>
+			<trans-unit id="settings.cyTaskManagement.view.layoutRootPath">
+				<source>Path to the layouts (frontend)</source>
+			</trans-unit>
+			<trans-unit id="settings.description.cyTaskManagement.view.layoutRootPath">
+				<source>Folder with own layouts. Example: EXT:my_sitepackage/Resources/Private/Extensions/CyTaskManagement/Layouts/</source>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>
